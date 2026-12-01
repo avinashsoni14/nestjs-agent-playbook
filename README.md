@@ -2,6 +2,8 @@
 
 Reusable instruction files that make AI coding agents (Claude Code, GitHub Copilot, Codex, Cursor) work like a team member on a NestJS + MongoDB financial backend: folder structure, layering, naming, guard rails, testing conventions, and a PR review skill built from real reviewer feedback.
 
+**🗺️ Visual guide:** [What's where in this playbook](https://claude.ai/artifact/14RRhHhVuCqkPo2tHxMGp8), an overview of each file and how they fit together.
+
 > These are templates. Replace every `<placeholder>` (e.g. `<your-service>`, `<module>`, `<entity>`) with your project's own names before use.
 
 ## What's inside
